@@ -1,0 +1,51 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Datasets and patient recordings
+Datasets/
+*.dat
+*.hea
+*.csv
+*.xlsx
+*.xls
+*.mat
+*.npy
+*.npz
+
+# Generated results
+Day1_Results/
+Day2_Results/
+
+# Trained models
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+
+# Research papers and archives
+Papers/
+*.zip
+*.7z
+*.rar
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Temporary files
+*.log
+*_backup.py
+.DS_Store
+Thumbs.db
